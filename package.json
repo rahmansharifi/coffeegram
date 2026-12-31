@@ -1,0 +1,21 @@
+{
+  "name": "coffeegram-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Coffeegram guide in English and Farsi, with runnable examples",
+  "license": "MIT",
+  "scripts": {
+    "check": "node scripts/check-docs.js",
+    "reference": "node scripts/generate-reference.js",
+    "test:examples": "node scripts/test-examples.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "coffeegram": "^6.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
