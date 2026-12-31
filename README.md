@@ -6,7 +6,7 @@ The complete guide to [Coffeegram](https://www.npmjs.com/package/coffeegram) 2.0
 
 ## Where to start
 
-| | |
+| --- | --- |
 | **Learn** | [The guide](docs/en/README.md): 20 pages, from [Introduction](docs/en/01-introduction.md) and [Quick start](docs/en/02-quick-start.md) to [Deployment and security](docs/en/14-deployment-and-security.md) and [Testing](docs/en/19-testing.md). |
 | **Look something up** | [The reference](docs/en/reference/README.md): every class, method, filter and type, generated from the TypeScript declarations. |
 | **Copy working code** | [Nine example bots](examples/README.md) that call every method, and [a tested bot](examples/testing). |
